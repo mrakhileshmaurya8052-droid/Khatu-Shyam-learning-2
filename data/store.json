@@ -1,0 +1,16 @@
+{
+  "accounts": [],
+  "submissions": [],
+  "portalConfig": {
+    "qrImageDataUrl": "",
+    "upiLabel": "Scan with any UPI app to pay",
+    "amountLabel": "Khatu Shyam learning Portal Access",
+    "telegramLink": "",
+    "whatsappLink": "",
+    "youtubeLink": "",
+    "communityTitle": "Khatu Shyam learning",
+    "blockCommunityPopups": true
+  },
+  "customBatches": [],
+  "urlOverrides": {}
+}

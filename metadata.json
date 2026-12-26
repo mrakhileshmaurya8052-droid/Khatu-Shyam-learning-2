@@ -1,0 +1,6 @@
+{
+  "name": "Khatu Shyam learning",
+  "description": "Khatu Shyam learning — Premium Study Portal for batches, notes, classes, and exam preparation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
